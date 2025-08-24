@@ -1,5 +1,5 @@
 # Wesley-Jose2404
-# 👋 Olá! Meu nome é Wesley José Samtos Loredo
+# 👋 Olá! Meu nome é Wesley José Santos Loredo
 
 Sou estudante de Análise e Desenvolvimento de Sistemas.
 
